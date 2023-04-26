@@ -5,7 +5,7 @@
 1. Create a PR merging `develop` into `master` and gather all necessary approvals.
 1. Merge the PR using "Create a merge commit" (i.e. **DO NOT SQUASH AND MERGE**)
     * **Note:** As of 2020-12-12, our repo has "Create a merge commit" disabled, so you'll need to temporarily enable "Allow merge commits" in the general settings and then disable it again once the merge is done).
-1. [Create a pre-release](https://github.com/BrightSpots/rcv/releases) using GitHub, making sure to check the "Set as a pre-release" option that the tag name follows the proper versioning format (e.g. v1.3.1).
+1. [Create a pre-release](https://github.com/BrightSpots/rcv/releases) using GitHub, making sure to check the "Set as a pre-release" option that the tag name follows the proper versioning format (e.g. v1.3.1). Save a draft first, and then publish that draft.
 
     * **Note:** there's no need to create a tag directly on the branch using git; you can type the branch name directly in the input on GitHub and click "create new tag on publish".
     * After publishing the pre-release, [this action](https://github.com/BrightSpots/rcv/actions/workflows/release.yml) will automatically create zips of the compiled code for Linux, Mac, and Windows (as well as SHA files for checksum verification), and attach them to the release as assets. 
@@ -21,8 +21,8 @@
 
 1. Create a branch off `master` and apply the hotfix in there.
 1. Follow all the steps in the "Creating a new release" section, with the following changes:
-    * The initial PR created should merge the hotfix branch into `master` (make sure this branch is NOT auto-deleted after the merge either by temporarily unchecking "Automatically delete head branches" in the general settings, or restoring the branch immediately after the PR merge is complete).
-    * Then, immediately after that merge is successful, merge the hotfix branch into `develop` as well (it should be safe to delete the hotfix branch after this.
+    * The initial PR created should merge the hotfix branch into `master`.
+    * When merging `master` back into `develop` (which will bring in the hotfix), use "Create a merge commit" if going the PR route.
 
 # Generating list of all error messages
 * **bash/ag:** find all logger.[info,warning,severe]: `for type in "info" "warning" "severe"; do ag --nofilename --multiline --ignore src/test "Logger[ ]*.[ ]*$type\([^)]*\);" > logger.$type.txt; done `
