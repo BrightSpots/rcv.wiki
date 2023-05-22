@@ -1,6 +1,6 @@
 The following file formats are supported:
   * CDF ([example](https://github.com/BrightSpots/rcv/tree/develop/src/test/resources/network/brightspots/rcv/test_data/aliases_cdf_json/))
-  * Clear Ballot  ([example](https://github.com/BrightSpots/rcv/tree/develop/src/test/resources/network/brightspots/rcv/test_data/cleal_ballot_kansas_primary/))
+  * Clear Ballot  ([example](https://github.com/BrightSpots/rcv/tree/develop/src/test/resources/network/brightspots/rcv/test_data/clear_ballot_kansas_primary/))
   * Dominion ([example](https://github.com/BrightSpots/rcv/tree/develop/src/test/resources/network/brightspots/rcv/test_data/dominion_alaska/))
   * ES&S ([example](https://github.com/BrightSpots/rcv/tree/develop/src/test/resources/network/brightspots/rcv/test_data/aliases_ess_xlsx/))
   * Hart ([example](https://github.com/BrightSpots/rcv/tree/develop/src/test/resources/network/brightspots/rcv/test_data/hart_cedar_park_school_board/))
