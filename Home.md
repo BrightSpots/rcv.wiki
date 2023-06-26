@@ -1,6 +1,6 @@
 # Creating a new release
 1. Ensure that:
-    * The version number has been incremented in `Main.java` and all other locations it appears before attempting to merge into `master`.
+    * The version number has been incremented in `Main.java`, `build.gradle`, `release.yml`, and all other locations it appears before attempting to merge into `master`.
     * The JDK version has been updated in GitHub actions (e.g. `test.yml`, `release.yml`, etc.) to match the JDK used during development.
 1. Create a PR merging `develop` into `master` and gather all necessary approvals.
 1. Merge the PR using "Create a merge commit" (i.e. **DO NOT SQUASH AND MERGE**)
