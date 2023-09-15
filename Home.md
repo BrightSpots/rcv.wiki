@@ -40,3 +40,9 @@
   * severe: "%s must be an integer from %d to %d if supplied for file source %s", fieldName, lowerBoundary, upperBoundary, inputLocation
   * severe: "%s should not be defined for CVR source with provider \"%s\" for file source %s", fieldName, provider, inputLocation
   * severe: "treatBlankAsUndeclaredWriteIn should not be true for CVR source with provider \"%s\"for file source %s", fieldName, provider, inputLocation
+
+# RCTab versioning
+* Development releases should end in *.999
+* Production releases should not
+
+That means that the develop branch should, in general, end in *.999, and the master branch should, in general, not. There may be reasonable exceptions to this.
