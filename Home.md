@@ -46,3 +46,5 @@
 * Production releases should not
 
 That means that the develop branch should, in general, end in *.999, and the master branch should, in general, not. There may be reasonable exceptions to this.
+
+Note: This replaces a past convention of adding `-alpha`, `-beta`, etc. after the _new_ version number. See [PR #719](https://github.com/BrightSpots/rcv/pull/719) for full discussion.
