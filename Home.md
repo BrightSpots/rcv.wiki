@@ -1,3 +1,12 @@
+# RCTab versioning
+* Development releases should end in *.999
+  * E.g.: if the _new_ version will be `1.4.0`, the development version leading up to its release should be called `1.3.999`
+* Production releases should not
+
+That means that the develop branch should, in general, end in *.999, and the master branch should, in general, not. There may be reasonable exceptions to this.
+
+Note: This replaces a past convention of adding `-alpha`, `-beta`, etc. after the _new_ version number. See [PR #719](https://github.com/BrightSpots/rcv/pull/719) for full discussion.
+
 # Creating a new release
 1. Ensure that:
     * The version number has been incremented in `Main.java`, `build.gradle`, `release.yml`, and all other locations it appears before attempting to merge into `master`.
@@ -40,12 +49,3 @@
   * severe: "%s must be an integer from %d to %d if supplied for file source %s", fieldName, lowerBoundary, upperBoundary, inputLocation
   * severe: "%s should not be defined for CVR source with provider \"%s\" for file source %s", fieldName, provider, inputLocation
   * severe: "treatBlankAsUndeclaredWriteIn should not be true for CVR source with provider \"%s\"for file source %s", fieldName, provider, inputLocation
-
-# RCTab versioning
-* Development releases should end in *.999
-  * E.g.: if the _new_ version will be `1.4.0`, the development version leading up to its release should be called `1.3.999`
-* Production releases should not
-
-That means that the develop branch should, in general, end in *.999, and the master branch should, in general, not. There may be reasonable exceptions to this.
-
-Note: This replaces a past convention of adding `-alpha`, `-beta`, etc. after the _new_ version number. See [PR #719](https://github.com/BrightSpots/rcv/pull/719) for full discussion.
