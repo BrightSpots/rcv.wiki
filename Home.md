@@ -1,7 +1,9 @@
 # RCTab versioning
-* Development releases should end in *.999
-  * E.g.: if the _new_ version will be `1.4.0`, the development version leading up to its release should be called `1.3.999`
-* Production releases should not
+
+* Development release versions should always end in `*.999`
+  * E.g.: if we're currently at version `1.3.1`, then the development version leading up to the next new version should be called `1.3.999` (no matter if the next version will be `1.3.2`, `1.4.0`, or `2.0.0`)
+  * E.g.: similarly, if we're currently at version `2.0.0`, the development version for the next release should be `2.0.999` regardless of what the next version will be (`2.0.1`, `2.1.0`, or `3.0.0`)
+* Production release versions should never end in `*.999`
 
 That means that the develop branch should, in general, end in *.999, and the master branch should, in general, not. There may be reasonable exceptions to this.
 
