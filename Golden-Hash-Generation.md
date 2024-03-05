@@ -22,7 +22,10 @@ Delete any `./build` directory in the source folder (if you failed to follow the
 
 ### Double-check versions
 
-In the extracted `rcv` source directory, run `./gradlew.bat --version` and ensure the java version is `17.0.2+8` and gradle is `7.5.1`.
+In the extracted `rcv` source directory, run `./gradlew.bat --version` and ensure the correct java and gradle version
+
+**RCTab versions before 2.0** Java is `17.0.2+8` and gradle is `7.5.1`.
+**RCTab versions 2.0 and after** Java is `20.0.1+9` and gradle is `8.1.1`.
 
 ### Create the zip package
 
