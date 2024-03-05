@@ -1,5 +1,5 @@
 ## Steps to generate golden hash on Windows
-ⓘ All the commands below assume you are not on an airgapped machine. If you are, replace `./gradlew.bat` with `gradle.bat` in all commands provided.
+ⓘ All the commands below assume you are not on an airgapped machine. If you are, you must [download Gradle](https://gradle.org/releases/) locally and add it to your path. Then, replace `./gradlew.bat` with `gradle.bat` in all following commands.
 
 ### Grab a fresh copy of the source
 Download a fresh copy of the repo from github. There are two ways to do this.
