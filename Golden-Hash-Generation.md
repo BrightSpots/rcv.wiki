@@ -27,23 +27,36 @@ Ensure you have a clean starting point. Delete the following folders **if they e
 - `~/.m2`
 - `~/.gradle`
 
-`~` stands for your user folder. For example in Windows `c:\Users\yourUserName`. In command prompt type `echo %USERPROFILE%` to find your user folder. 
+`~` stands for your user folder. For example, `c:\Users\yourUserName` in Windows, and `/Users/username` on Mac. Windows users can type `echo %USERPROFILE%` into the command prompt to find their user folder. 
 
-`./` stands for the path that you cloned the repo or extracted the zip into
+`./` stands for the path that you cloned the repo or extracted the zip into.
 
 ### Double-check versions
 
-In the extracted `rcv` source directory, run `./gradlew.bat --version` and ensure the correct java and gradle version
+In the extracted `rcv` source directory, run `./gradlew.bat --version` and ensure you're using the correct java and gradle version for the corressponding RCTab version.
 
-**RCTab versions before 2.0** Java is `17.0.2+8` and gradle is `7.5.1`.
-**RCTab versions 2.0 and after** Java is `20.0.1+9` and gradle is `8.1.1`.
+| RCTab Version | Java Version | Gradle version |
+| ------------- | ------------- | ------------- |
+| 1.3.0         | 17.0.2+8      | 7.5.1         |
+| 1.3.1         | 17.0.2+8      | 7.5.1         |
+| 1.3.2         | 17.0.2+8      | 7.5.1         |
+| 2.0.0         | 20.0.1+9      | 8.1.1         |
 
 ### Create the zip package
 
 In the extracted `rcv` source directory, run `./gradlew.bat jlinkZip`. This will create the `rcv.zip` file in the `.\build` folder. Do not open it! 
 
 ### Run sha-of-zip.bat
-run `.\.github\ations\sha-of-zip.bat .\build\rcv.zip 512`
+On Windows command prompt or Powershell, run:
+
+`.\.github\actions\sha-of-zip.bat .\build\rcv.zip 512`
+
+On Mac or Linux terminals, run:
+
+`./.github/actions/sha-of-zip.bat <OS> ./build/rcv.zip 512`
+
+Where `<OS>` is either Linux or Mac.
 
 ### Confirm output
-**v1.3.2** `b6fb9f096e2740b7860d87bcb0f92c6daace0a4d51537b7c706b9b73b74f6a2207df544bc3b070eebd6e38bbc487bc842d229e638b09a024d17214e431615bfb`
+
+**Windows v1.3.2** `b6fb9f096e2740b7860d87bcb0f92c6daace0a4d51537b7c706b9b73b74f6a2207df544bc3b070eebd6e38bbc487bc842d229e638b09a024d17214e431615bfb`
