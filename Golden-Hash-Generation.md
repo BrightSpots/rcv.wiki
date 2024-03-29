@@ -33,7 +33,7 @@ Ensure you have a clean starting point. Delete the following folders **if they e
 
 ### Double-check versions
 
-In the extracted `rcv` source directory, run `./gradlew.bat --version` and ensure you're using the correct java and gradle version for the corressponding RCTab version.
+In the extracted `rcv` source directory, run `./gradlew.bat --version` and ensure you're using the correct java and gradle version for the corresponding RCTab version.
 
 | RCTab Version | Java Version | Gradle version |
 | ------------- | ------------- | ------------- |
