@@ -15,7 +15,7 @@ Extract the source code to any location on your filesystem.
 
 
 #### Git Clone
-Do not use `git clone` or any other `git` tooling unless you are confident that your `git` preserves the Unix line endings. Ensure your git preserves unix line endings in the Command Prompt by typing `git config --get core.autocrlf`. You should see `false`. If you see `true` or `input`, change git config to preserve unix line endings by typing `git config --set core.auocrlf false`
+Do not use `git clone` or any other `git` tooling unless you are confident that your `git` preserves the Unix line endings. Ensure your git preserves unix line endings in the Command Prompt by typing `git config --get core.autocrlf`. You should see `false`. If you see `true` or `input`, change git config to preserve unix line endings by typing `git config core.autocrlf false`
 
 >ⓘ Line endings are invisible characters in all source files. When computing the hash of RCTab files in later steps, line endings must match in order to get the correct Golden Hash. 
 
