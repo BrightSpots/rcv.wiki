@@ -1,17 +1,6 @@
-# RCTab versioning
-
-* Development release versions should always end in `*.999`
-  * E.g.: if we're currently at version `1.3.1`, then the development version leading up to the next new version should be called `1.3.999` (no matter if the next version will be `1.3.2`, `1.4.0`, or `2.0.0`)
-  * E.g.: similarly, if we're currently at version `2.0.0`, the development version for the next release should be `2.0.999` regardless of what the next version will be (`2.0.1`, `2.1.0`, or `3.0.0`)
-* Production release versions should never end in `*.999`
-
-That means that the develop branch should, in general, end in *.999, and the master branch should, in general, not. There may be reasonable exceptions to this.
-
-Note: This replaces a past convention of adding `-alpha`, `-beta`, etc. after the _new_ version number. See [PR #719](https://github.com/BrightSpots/rcv/pull/719) for full discussion.
-
 # Creating a new release
 1. Ensure that:
-    * The version number has been incremented in `Main.java`, `build.gradle`, `release.yml`, and all other locations it appears before attempting to merge into `master`.
+    * The version number has been incremented in `Main.java`, `build.gradle`, `release.yml`, and all other locations it appears before attempting to merge into `master`. See the [RCTab versioning page](https://github.com/BrightSpots/rcv/wiki/RCTab-Versioning) to determine what version number you should use. 
     * The JDK version has been updated in GitHub actions (e.g. `test.yml`, `release.yml`, etc.) to match the JDK used during development.
 1. Create a PR merging `develop` into `master` and gather all necessary approvals.
 1. Merge the PR using "Create a merge commit" (i.e. **DO NOT SQUASH AND MERGE**)
