@@ -1,4 +1,6 @@
 # Creating a new release
+See the [Versioning Guidelines Wiki](https://github.com/BrightSpots/rcv/wiki/RCTab-Versioning) for detailed information about version numbers and what they mean. 
+
 1. Ensure that:
     * The version number has been incremented in `Main.java`, `build.gradle`, `release.yml`, and all other locations it appears before attempting to merge into `master`. See the [RCTab versioning page](https://github.com/BrightSpots/rcv/wiki/RCTab-Versioning) to determine what version number you should use. 
     * The JDK version has been updated in GitHub actions (e.g. `test.yml`, `release.yml`, etc.) to match the JDK used during development.
