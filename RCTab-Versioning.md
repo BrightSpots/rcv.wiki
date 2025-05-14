@@ -53,8 +53,10 @@ The Github [Release page](https://github.com/BrightSpots/rcv/releases). Release 
 
 ## Dev FAQ
 
+* What is up with the .999 versions?
+  * .999 indicates code that is either in active development or code that is development complete but not yet in an official release. We want to be very intentional to never make public a compiled package with the same version number but different code. The `.999` special case allows compiled code to be identified as not for public consumption.  
 * What branch does the rollup before a major release go into?   
-  * 1.999.4 in [this visual](https://drive.google.com/file/d/1TrxJdb7KTRXNDIEANxJwuiQJL-ejjtvy/view?usp=sharing). I’m imagining we make the decision to move all UPDATE\_PATHs forward to the RC and then merge each into the RC branch. A round of testing occurs to confirm the merges didn’t introduce any issues. When confirmed the final commit is bumping the main.java version number. Then this is merged back into master after internal testing approval. Certification testing occurs on this 2.0.0. IF we give 2.0.0 to a cert body and they find some issues that need to be fixed, then that is 2.0.1. So TDP and documentation can say "RCTab 2.0" which will never change, but we can continue churning out uniquely versioned RC's until we are certified.  
+  * 1.999.4 in the visual above. I’m imagining we make the decision to move all UPDATE\_PATHs forward to the RC and then merge each into the RC branch. A round of testing occurs to confirm the merges didn’t introduce any issues. When confirmed the final commit is bumping the main.java version number. Then this is merged back into master after internal testing approval. Certification testing occurs on this 2.0.0. IF we give 2.0.0 to a cert body and they find some issues that need to be fixed, then that is 2.0.1. So TDP and documentation can say "RCTab 2.0" which will never change, but we can continue churning out uniquely versioned RC's until we are certified.  
 * What about master and develop branches?  
   * Master is the internally approved release \+ absolutely required hotfixes.  
   * Develop acts as it currently does: master \+ any RC commits. Merged back into master after RC certification
