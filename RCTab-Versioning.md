@@ -22,7 +22,7 @@ Given a version number MAJOR.UPDATE\_PATH.PATCH, increment the:
 
 So let’s use an example. Let’s say we have **1.0.0** which was certified to EAC standards. It is out in the wild and being used by people. And then…
 
-* We are working on all the enhancements that people are asking for, what will eventually be 2.0.0. We identify our number one priority item, Enhancement A,  and get started on it. Enhancement A development is complete, tested and verified. This is **1.999.0** \- a special case for the UPGRADE\_PATH to differentiate this as the “Release Candidate.”  
+* We are working on all the enhancements that people are asking for, what will eventually be 2.0.0. We identify our number one priority item, Enhancement A,  and get started on it. Enhancement A development is complete, tested and verified. This is **1.999.0** \- a special case for the UPGRADE\_PATH to differentiate this as the “Release Candidate", an active work in progress.  
 * We are asked by Vendor A to make a vendor-specific update that they can use with their product. This is **1.1.0.**  
 * We are asked by Vendor B to make some vendor-specific updates that they can use with their product. They are only interested in production ready, certified code being in their release.  This is **1.2.0 \- branched directly from 1.0.0**. It does not have any un-certified 1.1.0 updates in it.  It is submitted for certification.   
 * There is a medium bug found in **1.0.0.** It would be best for this to go to all versions, but not necessary. It is fixed in 1.0.0 as **1.0.1**. We apply it to 1.1.0 and it becomes **1.1.1**. We apply it to 1.999.0 and it becomes **1.999.1**. We leave 1.2.0 as is \- it is in the middle of certification.   
