@@ -16,7 +16,7 @@ See the [Versioning Guidelines Wiki](https://github.com/BrightSpots/rcv/wiki/RCT
 1. After verifying that all three builds are working as intended, convert the pre-release into a release.
 1. Merge `master` back into `develop` to avoid potential conflicts in the future. This can either be done by:
     * (Preferred) Creating a PR and getting it approved, or
-    * Temporarily removing "Require a pull request before merging" on `develop` in the branch settings, merging `master` into `develop` locally, and pushing to develop directly.
+    * **Note:** Our repo has a merge queue in develop which squashes by default. Change the merge queue to use merge commits temporarily.
 1. Restore any repo settings that might have been modified during this process (e.g. disable "Allow merge commits" again, re-enable "Require a pull request before merging" on `develop`, etc.).
 
 # Creating a hotfix release
